@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- SEARCH BAR -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="@drawable/bg_input_round"
+        android:paddingHorizontal="12dp"
+        android:gravity="center_vertical"
+        android:layout_width="match_parent"
+        android:layout_height="48dp">
+
+        <!-- SEARCH ICON -->
+        <ImageView
+            android:src="@android:drawable/ic_menu_search"
+            app:tint="#6C4AB6"
+            android:layout_marginEnd="8dp"
+            android:layout_width="20dp"
+            android:layout_height="20dp"/>
+
+        <!-- SEARCH INPUT -->
+        <EditText
+            android:id="@+id/edtSearch"
+            android:hint="Search item"
+            android:background="@android:color/transparent"
+            android:textSize="14sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- FILTER BUTTON (LEFT ALIGN) -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="start"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- ALL (ACTIVE / DARK) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAll"
+            android:text="All"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            app:backgroundTint="#6C4AB6"
+            app:cornerRadius="20dp"
+            android:layout_marginEnd="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"/>
+
+        <!-- AVAILABLE (TRANSPARENT) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAvailable"
+            android:text="Available"
+            android:textAllCaps="false"
+            android:textColor="#6C4AB6"
+            app:backgroundTint="@android:color/transparent"
+            app:strokeColor="#6C4AB6"
+            app:strokeWidth="2dp"
+            app:cornerRadius="20dp"
+            android:layout_marginEnd="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"/>
+
+        <!-- UNAVAILABLE (TRANSPARENT) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUnavailable"
+            android:text="Unavailable"
+            android:textAllCaps="false"
+            android:textColor="#6C4AB6"
+            app:backgroundTint="@android:color/transparent"
+            app:strokeColor="#6C4AB6"
+            app:strokeWidth="2dp"
+            app:cornerRadius="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"/>
+    </LinearLayout>
+
+    <!-- LIST -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <TextView
+        android:id="@+id/txtEmpty"
+        android:text="Item tidak ditemukan"
+        android:textSize="14sp"
+        android:textColor="#757575"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

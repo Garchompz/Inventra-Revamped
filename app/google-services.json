@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1022183029446",
+    "project_id": "inventra-f447a",
+    "storage_bucket": "inventra-f447a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022183029446:android:f86d31889e9ca7b2c1b5c7",
+        "android_client_info": {
+          "package_name": "com.example.inventra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPxcRZBYS6GX3LlCK2-A40jjJGDh8fZJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022183029446:android:04d169a2510fd361c1b5c7",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPxcRZBYS6GX3LlCK2-A40jjJGDh8fZJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

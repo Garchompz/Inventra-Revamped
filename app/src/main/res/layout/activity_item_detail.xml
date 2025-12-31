@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@android:color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- IMAGE HEADER -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="280dp">
+
+                <ImageView
+                    android:id="@+id/imgItem"
+                    android:scaleType="centerCrop"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+                <!-- BACK BUTTON -->
+                <ImageButton
+                    android:id="@+id/btnBack"
+                    android:src="@android:drawable/ic_media_previous"
+                    android:background="@android:color/transparent"
+                    app:tint="@android:color/white"
+                    android:layout_margin="16dp"
+                    android:layout_gravity="top|start"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"/>
+
+                <!-- FAVORITE -->
+                <ImageButton
+                    android:id="@+id/btnFavorite"
+                    android:src="@android:drawable/btn_star_big_off"
+                    android:background="@android:color/transparent"
+                    app:tint="@android:color/white"
+                    android:layout_margin="16dp"
+                    android:layout_gravity="top|end"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"/>
+
+            </FrameLayout>
+
+            <!-- CONTENT CARD -->
+            <LinearLayout
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginTop="-24dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- ITEM NAME -->
+                <TextView
+                    android:id="@+id/txtItemName"
+                    android:text="Oscilloscope Digital"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <!-- STATUS & CATEGORY -->
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/txtStatus"
+                        android:text="Available"
+                        android:textSize="12sp"
+                        android:textColor="#2E7D32"
+                        android:padding="6dp"
+                        android:background="@drawable/bg_chip_green"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/txtCategory"
+                        android:text="Electronics"
+                        android:textSize="12sp"
+                        android:textColor="#6C4AB6"
+                        android:padding="6dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_chip_purple"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+
+                <!-- DESCRIPTION -->
+                <TextView
+                    android:text="Description"
+                    android:textStyle="bold"
+                    android:layout_marginTop="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/txtDescription"
+                    android:text="High precision electronic measuring instrument commonly used in laboratory experiments for signal analysis."
+                    android:textSize="14sp"
+                    android:textColor="#444444"
+                    android:layout_marginTop="6dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <!-- AVAILABLE SECTION -->
+                <LinearLayout
+                    android:id="@+id/layoutAvailable"
+                    android:orientation="vertical"
+                    android:layout_marginTop="20dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:text="Return Date"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/edtReturnDate"
+                        android:hint="Select return date (max 7 days)"
+                        android:focusable="false"
+                        android:clickable="true"
+                        android:background="@drawable/bg_input_round"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"/>
+
+
+                </LinearLayout>
+
+                <!-- NOT AVAILABLE SECTION -->
+                <LinearLayout
+                    android:id="@+id/layoutNotAvailable"
+                    android:visibility="gone"
+                    android:orientation="vertical"
+                    android:layout_marginTop="20dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:text="Currently Borrowed"
+                        android:textStyle="bold"
+                        android:textColor="#C62828"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/txtBorrowDate"
+                        android:text="Borrowed: 12 June 2025"
+                        android:layout_marginTop="6dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/txtReturnInfo"
+                        android:text="Return: 19 June 2025"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- BOTTOM BORROW BUTTON -->
+    <Button
+        android:id="@+id/btnBorrow"
+        android:text="Borrow Item"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#6C4AB6"
+        android:layout_margin="16dp"
+        android:layout_gravity="bottom"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

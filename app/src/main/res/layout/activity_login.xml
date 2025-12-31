@@ -1,0 +1,120 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- BACKGROUND GRADIENT -->
+    <View
+        android:background="@drawable/bg_gradient"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- WAVE -->
+    <ImageView
+        android:src="@drawable/bg_wave"
+        android:scaleType="fitXY"
+        android:layout_width="match_parent"
+        android:layout_height="520dp"
+        android:layout_gravity="top"/>
+
+    <!-- LOGIN CARD -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_gravity="center"
+        android:layout_margin="20dp"
+        android:radius="28dp"
+        android:elevation="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="26dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- TITLE -->
+            <TextView
+                android:id="@+id/txtTitle"
+                android:text="Login here"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#6C4AB6"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- SUBTITLE -->
+            <TextView
+                android:id="@+id/txtSubtitle"
+                android:text="Welcome back, you’ve been missed!"
+                android:textSize="16sp"
+                android:textColor="#757575"
+                android:gravity="center"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- EMAIL -->
+            <EditText
+                android:id="@+id/edtEmail"
+                android:hint="Email"
+                android:textSize="16sp"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/bg_input_round"
+                android:minHeight="56dp"
+                android:paddingHorizontal="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- PASSWORD -->
+            <EditText
+                android:id="@+id/edtPassword"
+                android:hint="Password"
+                android:textSize="16sp"
+                android:inputType="textPassword"
+                android:background="@drawable/bg_input_round"
+                android:minHeight="56dp"
+                android:paddingHorizontal="16dp"
+                android:layout_marginTop="14dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- FORGOT -->
+            <TextView
+                android:id="@+id/txtForgot"
+                android:text="Forgot your password?"
+                android:textSize="15sp"
+                android:textColor="#6C4AB6"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- BUTTON -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:text="Sign In"
+                android:textSize="17sp"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#6C4AB6"
+                android:textAllCaps="false"
+                android:minHeight="56dp"
+                android:layout_marginTop="22dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- REGISTER -->
+            <TextView
+                android:id="@+id/txtRegister"
+                android:text="Create new account"
+                android:textSize="16sp"
+                android:textColor="#6C4AB6"
+                android:gravity="center"
+                android:layout_marginTop="18dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

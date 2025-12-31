@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- BACKGROUND GRADIENT -->
+    <View
+        android:background="@drawable/bg_gradient"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+
+    <!-- CONTENT -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <!-- WAVE -->
+                <ImageView
+                    android:src="@drawable/bg_wave"
+                    android:scaleType="fitXY"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="20dp"
+                    android:orientation="vertical">
+
+                    <!-- GREETING -->
+                    <TextView
+                        android:text="Hello, welcome"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:shadowColor="#55000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <!-- USER NAME -->
+
+                    <!-- SUBTITLE -->
+                    <TextView
+                        android:id="@+id/txtUserName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="6dp"
+                        android:shadowColor="#66000000"
+                        android:shadowDx="0"
+                        android:shadowDy="2"
+                        android:shadowRadius="3"
+                        android:text="Erick"
+                        android:textColor="#4A148C"
+                        android:textSize="28sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:text="Laboratory Inventory System"
+                        android:textSize="18sp"
+                        android:textColor="#4A148C"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginBottom="24dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:layout_marginTop="-55dp">
+
+                <!-- LOGO -->
+                <ImageView
+                    android:src="@drawable/inventra"
+                    android:layout_width="180dp"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:layout_gravity="top|center_horizontal"
+                    android:layout_marginBottom="20dp"
+                    android:contentDescription="Inventra Logo"/>
+
+                <!-- MENU GRID -->
+                <GridLayout
+                    android:columnCount="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <include
+                        android:id="@+id/cardInventory"
+                        layout="@layout/card_menu_inventory"
+                        android:layout_width="0dp"
+                        android:layout_height="140dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="8dp"/>
+
+                    <include
+                        android:id="@+id/cardReturn"
+                        layout="@layout/card_menu_return"
+                        android:layout_width="0dp"
+                        android:layout_height="140dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="8dp"/>
+
+                    <include
+                        android:id="@+id/cardHistory"
+                        layout="@layout/card_menu_history"
+                        android:layout_width="0dp"
+                        android:layout_height="140dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="8dp"/>
+
+                    <include
+                        android:id="@+id/cardDamage"
+                        layout="@layout/card_menu_damage"
+                        android:layout_width="0dp"
+                        android:layout_height="140dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="8dp"/>
+
+                    <include
+                        android:id="@+id/cardNotification"
+                        layout="@layout/card_menu_notification"
+                        android:layout_width="0dp"
+                        android:layout_height="140dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="8dp"/>
+
+                </GridLayout>
+
+
+
+                <!-- BOTTOM SPACE -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="24dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</FrameLayout>

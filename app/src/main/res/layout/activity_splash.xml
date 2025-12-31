@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg_gradient"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- WAVE DIAGONAL TOP LEFT -->
+    <ImageView
+        android:src="@drawable/bg_wave"
+        android:layout_width="420dp"
+        android:layout_height="260dp"
+        android:rotation="-20"
+        android:alpha="0.6"
+        android:scaleType="fitXY"
+        android:layout_gravity="top|start"
+        android:translationX="-60dp"
+        android:translationY="-40dp"/>
+
+    <!-- WAVE DIAGONAL BOTTOM RIGHT -->
+    <ImageView
+        android:src="@drawable/bg_wave"
+        android:layout_width="420dp"
+        android:layout_height="260dp"
+        android:rotation="160"
+        android:alpha="0.45"
+        android:scaleType="fitXY"
+        android:layout_gravity="bottom|end"
+        android:translationX="60dp"
+        android:translationY="40dp"/>
+
+    <!-- CONTENT CENTER -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- LOGO -->
+        <ImageView
+            android:src="@drawable/inventra"
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:contentDescription="Inventra Logo"/>
+
+        <!-- LOADING -->
+        <ProgressBar
+            android:layout_marginTop="32dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:indeterminate="true"
+            android:indeterminateTint="#6C4AB6"/>
+
+        <!-- TEXT -->
+        <TextView
+            android:text="Loading..."
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#6C4AB6"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</FrameLayout>
